@@ -1,3 +1,5 @@
+Video DEMO link : https://drive.google.com/drive/folders/1nSV83Qzz6KQfzvMBl6bmTHfJeIwNNfUn?usp=sharing
+
 # NexusAI – Agentic Research Assistant
 
 NexusAI is an Agentic RAG-based research assistant built using the MultiHop-RAG dataset. Unlike conventional RAG systems that typically retrieve information in a single retrieval cycle, NexusAI can perform multiple searches, gather evidence from different documents, and combine the findings to answer complex questions.
@@ -34,8 +36,8 @@ The embedding model used is `all-mpnet-base-v2`, while `cross-encoder/ms-marco-M
 
 ### 1. Clone the repository
 
-git clone <repository-url>
-cd NexusAI_Agent
+git clone https://github.com/KKAKASHI06/NEXUSAI_AGENTIC_RAG_VaibhavTolani.git
+cd NEXUSAI_AGENTIC_RAG_VaibhavTolani
 
 
 ### 2. Create a virtual environment
